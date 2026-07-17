@@ -1,11 +1,13 @@
 baseURL = "https://praveen.kottarathil.net"
-languageCode = "en-us"
+defaultContentLanguage = "en"
 title = "Praveen Kottarathil"
 theme = "anubis"
-paginate = 3
 
-disqusShortname = ""
-googleAnalytics = ""
+[pagination]
+  pagerSize = 3
+
+[services.disqus]
+  shortname = ""
 
 [author]
   name = "Praveen Kottarathil"
