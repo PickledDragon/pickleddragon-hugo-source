@@ -1,0 +1,1 @@
+<a href="{{ .Destination | safeURL }}"{{ if eq .Title "_blank" }} target="_blank" rel="noopener"{{ else if .Title }} title="{{ .Title }}"{{ end }}>{{ .Text | safeHTML }}</a>
