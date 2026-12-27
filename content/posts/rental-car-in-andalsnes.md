@@ -1,5 +1,5 @@
 ---
-title: "Everyday local rationality: Tourists looking for a rental car in Åndalsnes"
+title: "Everyday local rationality: Tourists trying to get a rental car"
 date: 2026-12-25
 slug: "local-rationality-in-action-picking-up-a-rental-car-in-andalsnes"
 draft: true
