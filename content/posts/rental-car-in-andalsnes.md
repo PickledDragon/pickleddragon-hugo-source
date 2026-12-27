@@ -1,5 +1,5 @@
 ---
-title: "Everyday local rationality: Tourists looking for a rental car in Åndalsnes"
+title: "Lost in translation: Why smart tourists knock on the wrong door."
 date: 2026-12-25
 slug: "local-rationality-in-action-picking-up-a-rental-car-in-andalsnes"
 categories: ["engineering"]
