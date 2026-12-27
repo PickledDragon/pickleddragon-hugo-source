@@ -15,6 +15,7 @@ theme = "anubis"
 [params]
    author = "Praveen Kottarathil"
    description = "Random ramblings, straight from the basement IT department."
+   readMore = true
 
 [menu]
 
