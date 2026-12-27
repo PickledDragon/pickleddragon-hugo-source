@@ -2,7 +2,6 @@
 title: "Everyday local rationality: Tourists looking for a rental car in Åndalsnes"
 date: 2026-12-25
 slug: "local-rationality-in-action-picking-up-a-rental-car-in-andalsnes"
-draft: true
 categories: ["engineering"]
 tags: ["local-rationality", "human-factors", "postmortems"]
 ---
